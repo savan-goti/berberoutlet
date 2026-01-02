@@ -1,0 +1,158 @@
+
+
+@font-face {
+    font-family: 'DM Serif Display';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url(../fonts/DM_Serif_Display/DMSerifDisplay-Italic.ttf) format('woff2');
+}
+@font-face {
+    font-family: 'DM Serif Display';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(../fonts/DM_Serif_Display/DMSerifDisplay-Regular.ttf) format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-style: italic;
+    font-weight: 100 1000;
+    font-display: swap;
+    src: url(../fonts/DM_Sans/DMSans-Italic-VariableFont_opsz,wght.ttf) format('woff2');
+}
+@font-face {
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 100 1000;
+    font-display: swap;
+    src: url(../fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf) format('woff2');
+}
+
+.dm-sans-4 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-sans-5 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.dm-sans-6 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.dm-sans-7 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.dm-sans-8 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.dm-sans-9 {
+  font-family: "DM Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.dm-serif-display-regular {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.wrapper {
+  background: url("../images/Handcrafted.webp");
+  display: flex;
+  align-items: end;
+  background-attachment: fixed;
+  background-position: center;
+  max-width: 100%;
+  min-height: 800px;
+  background-size: cover;
+}
+
+.colection-wrapper {
+  background: url("../images/Azilal.png");
+  display: flex;
+  align-items: end;
+  background-attachment: fixed;
+  background-position: center;
+  max-width: 100%;
+  min-height: 500px;
+  background-size: cover;
+}
+
+.about-wrapper {
+  background: url("../images/about.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-attachment: fixed;
+  background-position: center;
+  max-width: 100%;
+  min-height: 800px;
+  background-size: cover;
+}
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  display: grid;
+  height: 24px !important;
+  width: 24px !important;
+  place-content: center;
+  border: 1px solid #1A1817;
+}
+input[type="checkbox"]::before,
+input[type="radio"]::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  box-shadow: inset 1em 1em #1A1817;
+}
+input[type="checkbox"]:checked::before,
+input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+@media (max-width: 1023px) {
+  .wrapper {
+    min-height: 480px;
+  }
+  .about-wrapper {
+    min-height: 480px;
+  }
+}
